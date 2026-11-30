@@ -70,8 +70,13 @@ service = "hw1
 ```
 
 ---
-## لینک دمو روی ورکر کلودفلر
+## لینک دمو روی ورکر کلودفلر(کلاینت)
 
 ```toml
 https://amlak.speedtestflare.ir/
+```
+## لینک دمو سرویس محاسبات
+
+```toml
+https://commissionservice.speedtestflare.ir/
 ```
